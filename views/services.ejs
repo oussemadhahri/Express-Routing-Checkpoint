@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!--
+    Vue : page "Nos services"
+    - Présente les offres principales sous forme de cartes
+    - Inclut la navigation partagée et un footer
+-->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos services | ExpressChek</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-services">
+    <header class="top-bar">
+        <div class="marque">
+            <span class="marque__logo">ExpressChek</span>
+            <p class="marque__baseline">Conseil & support digital</p>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/services">Nos services</a></li>
+                <li><a href="/contact">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero--secondaire">
+            <div class="hero__texte">
+                <p class="sur-titre">Nos services</p>
+                <h1>Des prestations calibrées pour vos objectifs</h1>
+                <p>Audit, conception, déploiement et accompagnement : nous couvrons l'ensemble de la chaîne de valeur pour propulser vos initiatives numériques.</p>
+            </div>
+            <figure class="hero__media">
+                <img src="services.avif" alt="Illustration de nos services">
+            </figure>
+        </section>
+
+        <section class="cartes-services" aria-label="Détails des offres">
+            <article>
+                <h2>Pilotage de projet</h2>
+                <p>Structuration des jalons, mise en place des KPI et reporting visuel pour aligner toutes les parties prenantes.</p>
+            </article>
+            <article>
+                <h2>Intégration technique</h2>
+                <p>Connexion d'API, automatisation des processus et déploiement cloud en conformité avec vos standards.</p>
+            </article>
+            <article>
+                <h2>Support continu</h2>
+                <p>Cellule d'experts disponible du lundi au vendredi pour répondre à vos questions et résoudre les incidents.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <%= new Date().getFullYear() %> ExpressChek · Services gérés de A à Z</p>
+    </footer>
+</body>
+</html>

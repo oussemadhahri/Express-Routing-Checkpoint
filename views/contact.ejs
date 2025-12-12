@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--
+    Vue : page "Nous contacter"
+    - Formulaire de contact (statique) et coordonnées
+    - Les champs sont d'exemple et ne modifient pas la logique serveur
+-->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nous contacter | ExpressChek</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-contact">
+    <header class="top-bar">
+        <div class="marque">
+            <span class="marque__logo">ExpressChek</span>
+            <p class="marque__baseline">Conseil & support digital</p>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/services">Nos services</a></li>
+                <li><a href="/contact">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero--secondaire">
+            <div class="hero__texte">
+                <p class="sur-titre">Nous contacter</p>
+                <h1>Discutons de vos enjeux</h1>
+                <p>Décrivez-nous votre contexte, nous revenons vers vous avec un plan d'action précis en moins de 24h ouvrées.</p>
+            </div>
+            <figure class="hero__media">
+                <img src="contact.avif" alt="Équipe support">
+            </figure>
+        </section>
+
+        <section class="contact-wrapper">
+            <article class="contact-info">
+                <h2>Coordonnées directes</h2>
+                <ul>
+                    <li><strong>Téléphone :</strong> +216 58 032 603</li>
+                    <li><strong>Email :</strong> bonjour@expresschek.com</li>
+                    <li><strong>Adresse :</strong> 42 avenue des Entrepreneurs, Manouba</li>
+                    <li><strong>Horaires :</strong> Lundi - Vendredi · 9h à 17h</li>
+                </ul>
+            </article>
+
+            <form class="contact-form" aria-label="Formulaire de contact">
+                <label>Votre nom
+                    <input type="text" name="nom" placeholder="Nom complet" required>
+                </label>
+                <label>Adresse email
+                    <input type="email" name="email" placeholder="prenom@entreprise.com" required>
+                </label>
+                <label>Message
+                    <textarea name="message" rows="4" placeholder="Parlez-nous de votre projet" required></textarea>
+                </label>
+                <button type="submit" class="btn btn--primaire">Envoyer la demande</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <%= new Date().getFullYear() %> ExpressChek · Contact privilégié</p>
+    </footer>
+</body>
+</html>

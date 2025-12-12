@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!--
+    Vue : page d'erreur (service indisponible)
+    - Rendue lorsque le middleware `disponible` bloque l'accès hors des horaires définis
+    - Affiche un message explicatif passé par le middleware
+-->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service indisponible | ExpressChek</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body class="page-erreur">
+    <header class="top-bar">
+        <div class="marque">
+            <span class="marque__logo">ExpressChek</span>
+            <p class="marque__baseline">Conseil & support digital</p>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/services">Nos services</a></li>
+                <li><a href="/contact">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="erreur">
+        <h1>Oups, nous sommes fermés</h1>
+        <p><%= typeof message !== 'undefined' ? message : "Veuillez revenir sur nos horaires de permanence." %></p>
+        <figure class="hero__media">
+            <img src="erreur.avif" alt="Service momentanément indisponible">
+        </figure>
+    </main>
+
+    <footer>
+        <p>&copy; <%= new Date().getFullYear() %> ExpressChek · Equipe support</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!--
+    Vue : page d'accueil
+    - Contient la navigation principale (Accueil / Nos services / Nous contacter)
+    - Section hero, points d'engagement et footer
+    Les commentaires sont en français et n'affectent pas le rendu.
+-->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil | ExpressChek</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-accueil">
+    <!-- Barre de navigation commune -->
+    <header class="top-bar">
+        <div class="marque">
+            <span class="marque__logo">ExpressChek</span>
+            <p class="marque__baseline">Conseil & support digital</p>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/services">Nos services</a></li>
+                <li><a href="/contact">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__texte">
+                <p class="sur-titre">Accueil</p>
+                <h1>Accélérez vos projets en toute sérénité</h1>
+                <p>ExpressChek accompagne les équipes ambitieuses avec des méthodologies éprouvées, des outils fiables et une expertise terrain.</p>
+                <div class="hero__actions">
+                    <a class="btn btn--primaire" href="/services">Explorer nos solutions</a>
+                    <a class="btn btn--secondaire" href="/contact">Parler à un expert</a>
+                </div>
+            </div>
+            <figure class="hero__media">
+                <img src="home.avif" alt="Illustration d'accueil">
+                <figcaption class="sr-only">Présentation inspirante de l'équipe ExpressChek</figcaption>
+            </figure>
+        </section>
+
+        <section class="grille-points" aria-label="Engagements clés">
+            <article>
+                <h2>Réactivité</h2>
+                <p>Des réponses sous 24h pour garantir une prise de décision rapide.</p>
+            </article>
+            <article>
+                <h2>Qualité</h2>
+                <p>Des livrables testés et documentés, prêts à être déployés.</p>
+            </article>
+            <article>
+                <h2>Accompagnement</h2>
+                <p>Coaching sur mesure pour aligner les équipes et gagner en autonomie.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <%= new Date().getFullYear() %> ExpressChek · Excellence opérationnelle</p>
+    </footer>
+</body>
+</html>
